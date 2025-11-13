@@ -1,0 +1,16 @@
+{
+  "name": "porto",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "vite": "^7.2.2"
+  },
+  "scripts": {
+    "dev": "vite"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
